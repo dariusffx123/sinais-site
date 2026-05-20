@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>7 Sinais Impactantes Que Deus Nos Adverte Sobre o Fim dos Tempos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #c9a84c;
+      --gold-light: #f0c96e;
+      --dark: #0d0d0d;
+      --dark2: #151515;
+      --dark3: #1e1e1e;
+      --dark4: #252525;
+      --text: #e8e8e8;
+      --text-muted: #aaa;
+      --green: #22c55e;
+      --green-dark: #16a34a;
+      --red: #dc2626;
+      --orange: #ea580c;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--dark);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+    /* ── ALERT BANNER ── */
+    .alert-banner {
+      background: linear-gradient(135deg, #7f1d1d, #991b1b);
+      text-align: center;
+      padding: 14px 20px;
+      border-bottom: 2px solid #fca5a5;
+    }
+    .alert-banner p {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #fff;
+      text-transform: uppercase;
+    }
+    .alert-banner span { color: #fca5a5; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(180deg, #0d0d0d 0%, #1a1008 100%);
+      padding: 60px 20px 50px;
+      text-align: center;
+      border-bottom: 1px solid #2a2000;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(201,168,76,0.15);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 100px;
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-family: 'Merriweather', serif;
+      font-size: clamp(1.7rem, 5vw, 2.6rem);
+      font-weight: 900;
+      line-height: 1.25;
+      color: #fff;
+      margin-bottom: 22px;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold-light);
+    }
+    .hero-sub {
+      font-size: 1.05rem;
+      color: #bbb;
+      max-width: 580px;
+      margin: 0 auto 36px;
+    }
+    .hero-image {
+      max-width: 320px;
+      width: 100%;
+      margin: 0 auto 36px;
+      display: block;
+      filter: drop-shadow(0 20px 40px rgba(201,168,76,0.25));
+    }
+
+    /* ── BUTTONS ── */
+    .btn-primary {
+      display: inline-block;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 18px 36px;
+      border-radius: 8px;
+      text-decoration: none;
+      letter-spacing: 0.03em;
+      box-shadow: 0 4px 24px rgba(34,197,94,0.4);
+      transition: transform 0.15s, box-shadow 0.15s;
+      text-transform: uppercase;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(34,197,94,0.5);
+    }
+    .btn-primary.large { font-size: 1.1rem; padding: 22px 44px; }
+    .btn-sub {
+      display: block;
+      font-size: 0.75rem;
+      color: #888;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    /* ── SECTION BASE ── */
+    section { padding: 64px 20px; }
+    section + section { border-top: 1px solid #222; }
+
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .section-title {
+      font-family: 'Merriweather', serif;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+    .section-body { color: #bbb; font-size: 1rem; margin-bottom: 16px; }
+
+    /* ── QUOTE ── */
+    .bible-quote {
+      background: var(--dark3);
+      border-left: 4px solid var(--gold);
+      padding: 20px 24px;
+      border-radius: 0 8px 8px 0;
+      margin: 32px 0;
+    }
+    .bible-quote p {
+      font-family: 'Merriweather', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: #ddd;
+      line-height: 1.7;
+    }
+    .bible-quote cite {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--gold);
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    /* ── SIGNS ── */
+    .signs-grid { display: flex; flex-direction: column; gap: 20px; margin-top: 36px; }
+    .sign-card {
+      background: var(--dark3);
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .sign-number {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--gold), #a07830);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1rem;
+      color: #000;
+    }
+    .sign-card h3 {
+      font-family: 'Merriweather', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .sign-card p { font-size: 0.92rem; color: #aaa; line-height: 1.6; }
+
+    /* ── PRODUCT IMAGE SECTION ── */
+    .product-display { text-align: center; }
+    .product-display img {
+      max-width: 400px;
+      width: 100%;
+      filter: drop-shadow(0 20px 50px rgba(201,168,76,0.2));
+    }
+
+    /* ── BONUS ── */
+    .bonus-label {
+      text-align: center;
+      font-size: 1.3rem;
+      margin-bottom: 36px;
+    }
+    .bonus-cards { display: flex; flex-direction: column; gap: 20px; }
+    .bonus-card {
+      background: var(--dark3);
+      border: 1px solid #2e2e1a;
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .bonus-card img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+    .bonus-tag {
+      display: inline-block;
+      background: rgba(34,197,94,0.15);
+      border: 1px solid #22c55e;
+      color: #22c55e;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 100px;
+      margin-bottom: 10px;
+    }
+    .bonus-card h3 {
+      font-family: 'Merriweather', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .bonus-card p { font-size: 0.9rem; color: #aaa; }
+    .bonus-value {
+      font-size: 0.82rem;
+      color: var(--gold);
+      margin-top: 8px;
+      font-weight: 600;
+    }
+    .bonus-value s { color: #666; font-weight: 400; }
+
+    /* ── SUMMARY BOX ── */
+    .summary-box {
+      background: var(--dark3);
+      border: 1px solid #2a2a2a;
+      border-radius: 16px;
+      padding: 36px;
+      text-align: center;
+    }
+    .summary-box h2 {
+      font-family: 'Merriweather', serif;
+      font-size: 1.3rem;
+      color: var(--gold-light);
+      margin-bottom: 28px;
+    }
+    .summary-list { list-style: none; text-align: left; margin-bottom: 28px; }
+    .summary-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid #2a2a2a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+    .summary-list li:last-child { border-bottom: none; }
+    .summary-list .item-name { display: flex; align-items: center; gap: 10px; }
+    .summary-list .item-price { font-weight: 700; color: var(--gold); }
+    .summary-list .item-free { font-weight: 700; color: var(--green); }
+    .total-line {
+      border-top: 2px solid #333;
+      padding-top: 20px;
+      margin-top: 8px;
+    }
+    .total-line .label { font-size: 0.85rem; color: #888; margin-bottom: 4px; }
+    .total-original { font-size: 1.1rem; color: #666; text-decoration: line-through; margin-bottom: 4px; }
+    .total-price {
+      font-family: 'Merriweather', serif;
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1;
+    }
+    .total-price span { font-size: 1.4rem; vertical-align: super; margin-right: 4px; }
+    .total-note { font-size: 0.8rem; color: #777; margin-top: 8px; }
+
+    /* ── URGENCY ── */
+    .urgency {
+      background: linear-gradient(135deg, #7f1d1d, #991b1b);
+      text-align: center;
+      padding: 48px 20px;
+      border-top: none;
+    }
+    .urgency h2 {
+      font-family: 'Merriweather', serif;
+      font-size: clamp(1.3rem, 4vw, 1.9rem);
+      color: #fff;
+      margin-bottom: 16px;
+    }
+    .urgency p { color: #fca5a5; margin-bottom: 28px; font-size: 0.95rem; }
+
+    /* ── TRUST BADGES ── */
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 0.8rem;
+      color: #ccc;
+    }
+    .badge-icon { font-size: 1.1rem; }
+
+    /* ── GUARANTEE ── */
+    .guarantee-section { text-align: center; }
+    .guarantee-inner {
+      background: var(--dark3);
+      border: 1px solid #2a2a2a;
+      border-radius: 16px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .guarantee-inner img { width: 120px; }
+    .guarantee-inner h2 {
+      font-family: 'Merriweather', serif;
+      font-size: 1.4rem;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .guarantee-inner p { color: #aaa; font-size: 0.97rem; max-width: 520px; }
+
+    /* ── FAQ ── */
+    .faq-list { display: flex; flex-direction: column; gap: 16px; margin-top: 32px; }
+    .faq-item {
+      background: var(--dark3);
+      border: 1px solid #2a2a2a;
+      border-radius: 10px;
+      padding: 22px 24px;
+    }
+    .faq-item h3 {
+      font-size: 0.97rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .faq-item p { font-size: 0.9rem; color: #aaa; }
+
+    /* ── FINAL CTA ── */
+    .final-cta {
+      text-align: center;
+      background: var(--dark2);
+      padding: 80px 20px;
+    }
+    .final-cta h2 {
+      font-family: 'Merriweather', serif;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      color: #fff;
+      margin-bottom: 16px;
+    }
+    .final-cta p { color: #999; margin-bottom: 36px; font-size: 0.95rem; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #080808;
+      border-top: 1px solid #1a1a1a;
+      padding: 32px 20px;
+      text-align: center;
+    }
+    footer p { font-size: 0.78rem; color: #555; margin-bottom: 8px; }
+    footer a { color: #666; text-decoration: none; margin: 0 8px; }
+    footer a:hover { color: #999; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 520px) {
+      .bonus-card { flex-direction: column; }
+      .sign-card { flex-direction: column; }
+      .guarantee-inner { padding: 28px 20px; }
+      .summary-box { padding: 24px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ALERT BANNER -->
+  <div class="alert-banner">
+    <p>⚠️ ALERTA BÍBLICO URGENTE &nbsp;|&nbsp; <span>Acesso imediato disponível agora</span></p>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="container">
+      <div class="hero-badge">⚠️ Guia Profético Bíblico</div>
+      <h1>7 Sinais Impactantes Que<br/><em>Deus Nos Adverte</em><br/>Sobre o Fim dos Tempos</h1>
+      <p class="hero-sub">Um guia claro, baseado nas Escrituras, que revela os 7 avisos proféticos que o próprio Jesus nos deixou — para que você reconheça o tempo em que vivemos, caminhe em fé e não em medo.</p>
+      <img src="images/ebook-main.png" alt="7 Sinais Impactantes" class="hero-image" />
+      <a href="https://pay.hotmart.com/P105391883Y?checkoutMode=10&bid=1776546965642" class="btn-primary large">ACESSO IMEDIATO →</a>
+      <span class="btn-sub">🔒 Pagamento 100% seguro &nbsp;·&nbsp; Entrega imediata &nbsp;·&nbsp; Garantia de 7 dias</span>
+    </div>
+  </div>
+
+  <!-- O QUE NINGUÉM TE CONTA -->
+  <section style="background: var(--dark2);">
+    <div class="container">
+      <span class="section-label">O que ninguém te conta</span>
+      <h2 class="section-title">Não se trata de ter medo do fim dos tempos — mas de entender os sinais antes que seja tarde demais.</h2>
+      <p class="section-body">Já existem padrões claros acontecendo… mas a maioria das pessoas os ignora ou os interpreta errado.</p>
+      <p class="section-body">Você está prestes a descobrir 7 sinais que muitos consideram avisos divinos — não como histórias distantes… mas como eventos que podem estar mais perto do que você imagina. Pequenos detalhes que mudam completamente a forma como você vê o mundo.</p>
+      <div class="bible-quote">
+        <p>"Vigiai, pois, porque não sabeis a que hora há de vir o vosso Senhor."</p>
+        <cite>— Mateus 24:42</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE VOCÊ VAI DESCOBRIR -->
+  <section>
+    <div class="container">
+      <span class="section-label">Dentro do Ebook Você Vai Descobrir...</span>
+      <h2 class="section-title">Os 7 sinais proféticos que Jesus nos advertiu para observar</h2>
+      <div class="signs-grid">
+        <div class="sign-card">
+          <div class="sign-number">1</div>
+          <div>
+            <h3>Sinal #1 — O Sinal das Nações</h3>
+            <p>Por que Jesus nos disse para "observar as nações" — e o padrão moderno de conflitos que reflete Suas palavras exatas quase dois mil anos depois.</p>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-number">2</div>
+          <div>
+            <h3>Sinal #2 — O Sinal da Terra</h3>
+            <p>Os terremotos, tempestades e padrões naturais que os profetas descreveram — e o que os dados atuais revelam sobre o quanto estamos vivendo essa advertência.</p>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-number">3</div>
+          <div>
+            <h3>Sinal #3 — O Sinal da Falsa Luz</h3>
+            <p>Como reconhecer os "sinais e prodígios" que Jesus disse que enganariam até os escolhidos — e o teste simples de discernimento que poucos crentes aprendem.</p>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-number">4</div>
+          <div>
+            <h3>Sinal #4 — O Sinal da Iniquidade</h3>
+            <p>O colapso da verdade moral e o que as Escrituras dizem sobre o tempo em que "os homens chamam o mal de bem e o bem de mal."</p>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-number">5</div>
+          <div>
+            <h3>Sinal #5 — O Sinal da Perseguição</h3>
+            <p>Por que seguir a Cristo abertamente está voltando a custar caro pelo mundo — e o que Jesus nos disse para esperar quando isso acontecer.</p>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-number">6</div>
+          <div>
+            <h3>Sinal #6 — O Sinal do Evangelho</h3>
+            <p>A única profecia que Jesus disse que precisava se cumprir antes do fim. Estamos mais perto do que a maioria imagina.</p>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-number">7</div>
+          <div>
+            <h3>Sinal #7 — O Sinal Final</h3>
+            <p>O sinal que a maioria dos cristãos ignora completamente. Escondido à vista de todos nos Evangelhos — e o mais importante de todos.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top: 44px;">
+        <a href="https://pay.hotmart.com/P105391883Y?checkoutMode=10&bid=1776546965642" class="btn-primary">SIM, ME MOSTRE OS 7 SINAIS →</a>
+        <span class="btn-sub">Acesso digital imediato por apenas R$ 17,90</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTO -->
+  <section style="background: var(--dark2); text-align:center;">
+    <div class="container product-display">
+      <img src="images/product-display.png" alt="Produto" />
+    </div>
+  </section>
+
+  <!-- BONUS -->
+  <section>
+    <div class="container">
+      <div class="bonus-label">🎁 <strong>Bônus especiais</strong> 🎁</div>
+      <div class="bonus-cards">
+        <div class="bonus-card">
+          <img src="images/bonus-1.png" alt="Bônus 1" />
+          <div>
+            <span class="bonus-tag">Bônus Grátis</span>
+            <h3>O Segredo da Oração Que Jó Usou para Não Se Afastar de Deus</h3>
+            <p>Um guia curto e poderoso sobre o padrão de oração que sustentou Jó em seu momento mais sombrio — e como aplicá-lo no seu caminhar diário pra se manter firme quando a vida sacudir.</p>
+            <p class="bonus-value">Valor: <s>R$ 47</s> → <strong style="color:#22c55e">GRÁTIS</strong></p>
+          </div>
+        </div>
+        <div class="bonus-card">
+          <img src="images/bonus-2.png" alt="Bônus 2" />
+          <div>
+            <span class="bonus-tag">Bônus Grátis</span>
+            <h3>30 Orações Poderosas de Jesus Que Fortalecem Sua Vida</h3>
+            <p>Trinta orações curtas, baseadas nas próprias palavras de Jesus. Orações simples e profundas que poucos praticam no dia a dia — feitas para renovar sua fé, paz e direção.</p>
+            <p class="bonus-value">Valor: <s>R$ 47</s> → <strong style="color:#22c55e">GRÁTIS</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUMMARY / PRICING -->
+  <section style="background: var(--dark2);">
+    <div class="container">
+      <div class="summary-box">
+        <h2>Tudo o Que Você Recebe Hoje</h2>
+        <ul class="summary-list">
+          <li>
+            <span class="item-name">📖 Ebook: 7 Sinais Impactantes</span>
+            <span class="item-price">R$ 97</span>
+          </li>
+          <li>
+            <span class="item-name">🎁 Bônus 1 — Oração de Jó</span>
+            <span class="item-free">GRÁTIS</span>
+          </li>
+          <li>
+            <span class="item-name">🎁 Bônus 2 — 30 Orações de Jesus</span>
+            <span class="item-free">GRÁTIS</span>
+          </li>
+        </ul>
+        <div class="total-line">
+          <div class="label">Valor total real</div>
+          <div class="total-original">R$ 191,00</div>
+          <div style="font-size:0.85rem; color:#888; margin: 6px 0;">Hoje você paga apenas</div>
+          <div class="total-price"><span>R$</span>17,90</div>
+          <div class="total-note">Pagamento único · Acesso vitalício · Todos os cartões</div>
+        </div>
+        <div style="margin-top: 32px;">
+          <a href="https://pay.hotmart.com/P105391883Y?checkoutMode=10&bid=1776546965642" class="btn-primary large">QUERO ACESSO IMEDIATO →</a>
+          <span class="btn-sub">🔒 Ambiente 100% seguro e criptografado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- URGENCY -->
+  <section class="urgency">
+    <div class="container">
+      <h2>⚠️ OS SINAIS NÃO VÃO ESPERAR!</h2>
+      <p>Cada dia que passa, os eventos ao redor do mundo se intensificam. Você já reconhece os sinais — a questão é: está preparado para compreendê-los?</p>
+      <a href="https://pay.hotmart.com/P105391883Y?checkoutMode=10&bid=1776546965642" class="btn-primary large">SIM, QUERO OS 7 SINAIS →</a>
+      <div class="trust-badges">
+        <div class="badge"><span class="badge-icon">🔒</span> Pagamento seguro</div>
+        <div class="badge"><span class="badge-icon">📧</span> Entrega imediata</div>
+        <div class="badge"><span class="badge-icon">💳</span> Todos os cartões</div>
+        <div class="badge"><span class="badge-icon">✅</span> Reembolso 7 dias</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section class="guarantee-section">
+    <div class="container">
+      <div class="guarantee-inner">
+        <img src="images/guarantee-seal.png" alt="Garantia de 7 Dias" />
+        <div>
+          <h2>7 DIAS — GARANTIA SEM RISCO!</h2>
+          <p>Leia cada página. Ore sobre o que encontrar. Reflita com calma.</p>
+          <p style="margin-top:12px;">Se em 7 dias você não sentir que este ebook abriu seus olhos pra verdades que você estava deixando passar — nos escreva um único e-mail e devolvemos cada centavo.</p>
+          <p style="margin-top:12px; color: var(--gold);">Sem formulários. Sem burocracia. Sem ressentimento.<br/>Nós carregamos o risco. Você carrega a bênção.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="background: var(--dark2);">
+    <div class="container">
+      <span class="section-label">Perguntas Comuns</span>
+      <h2 class="section-title">Sinais do Fim</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Isso é baseado na Bíblia ou na opinião de alguém?</h3>
+          <p>Cada capítulo está ancorado nas Escrituras, com referências de capítulo e versículo ao longo do texto. Sem revelações privadas, sem datas marcadas, sem especulações fora do que a Palavra de Deus realmente diz.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Não sou estudioso da Bíblia — vou conseguir entender?</h3>
+          <p>Sim. O ebook foi escrito em linguagem clara e simples para crentes comuns. Não precisa de formação em teologia. Cada conceito é explicado passo a passo.</p>
+        </div>
+        <div class="faq-item">
+          <h3>É um livro físico ou digital?</h3>
+          <p>É um ebook digital (PDF), entregue na hora após a compra. Você pode ler no celular, tablet, computador ou imprimir em casa se preferir.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Em quanto tempo recebo o acesso?</h3>
+          <p>Na hora. Assim que seu pagamento for confirmado, você recebe um e-mail com o link de download.</p>
+        </div>
+        <div class="faq-item">
+          <h3>E se eu não gostar?</h3>
+          <p>Envie um único e-mail dentro de 7 dias e devolvemos seu dinheiro integral. Sem perguntas.</p>
+        </div>
+        <div class="faq-item">
+          <h3>O pagamento é seguro?</h3>
+          <p>Sim. O pagamento é processado por um sistema criptografado de padrão internacional. Suas informações nunca ficam guardadas em nossos servidores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="final-cta">
+    <div class="container">
+      <h2>Um Guia Ancorado nas Escrituras</h2>
+      <p>Prepare seu coração. Entenda os sinais. Caminhe em fé, não em medo.</p>
+      <a href="https://pay.hotmart.com/P105391883Y?checkoutMode=10&bid=1776546965642" class="btn-primary large">QUERO OS 7 SINAIS →</a>
+      <span class="btn-sub">R$ 17,90 · Pagamento único · Acesso vitalício</span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2026 — Todos os direitos reservados</p>
+      <p>
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">Política de Reembolso</a>
+      </p>
+      <p style="margin-top:12px; font-size:0.7rem; color:#444;">Este produto é vendido pela plataforma Hotmart. O produtor é responsável pelo conteúdo.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
